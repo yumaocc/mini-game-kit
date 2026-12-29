@@ -1,0 +1,28 @@
+# Dependencies and local package output
+node_modules/
+releases/
+*.tgz
+*.zip
+*.log
+
+# Generated projects, local tests and reports
+/projects/
+coverage/
+playwright-report/
+test-results/
+.cache/
+.tmp/
+
+# Local configuration
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+.vscode/
+.idea/
+
+# dist/ contains the versioned offline runtime used by the skill.

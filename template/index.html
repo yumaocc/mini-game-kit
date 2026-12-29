@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <link rel="icon" href="data:,">
+  <title>Mini Game Kit</title>
+  <style>
+    html, body { margin: 0; overflow: hidden; }
+    body {
+      box-sizing: border-box; width: 100%; height: 100vh; height: 100dvh;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+      background: #111; display: grid; place-items: center; container-type: size;
+    }
+    #surface { position: relative; width: 100%; height: 100%; min-width: 0; min-height: 0; overflow: hidden; }
+    @supports (width: 1cqw) {
+      #surface[data-orientation="portrait"] { width: min(100cqw, 56.25cqh); height: min(100cqh, 177.777778cqw); }
+      #surface[data-orientation="landscape"] { width: min(100cqw, 177.777778cqh); height: min(100cqh, 56.25cqw); }
+    }
+  </style>
+</head>
+<body>
+  <main id="surface"></main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

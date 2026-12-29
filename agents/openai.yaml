@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用小游戏开发"
+  short_description: "用 Mini Game Kit 开发、修改和验证 2D、2.5D 与 3D 小游戏"
+  default_prompt: "请用 $mini-game-kit 根据我的想法开发小游戏，自动选择画面和基础模块，完成后运行验证。"

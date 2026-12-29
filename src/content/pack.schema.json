@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mini Game Kit 内容包",
+  "description": "资源和场景分别按 id 唯一。场景的 assets 只能引用本包中已声明的资源 id。生成后请调用 validatePack 校验引用。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "version", "assets", "scenes", "data"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "$ref": "#/$defs/identifier" },
+    "version": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "assets": { "type": "array", "items": { "$ref": "#/$defs/asset" } },
+    "scenes": { "type": "array", "items": { "$ref": "#/$defs/scene" } },
+    "data": { "type": "object", "description": "由项目定义的全局 JSON 数据。" }
+  },
+  "$defs": {
+    "identifier": { "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]*$" },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "src"],
+      "properties": {
+        "id": { "$ref": "#/$defs/identifier" },
+        "type": { "$ref": "#/$defs/identifier", "description": "对应宿主注册的加载器类型。" },
+        "src": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-][A-Za-z0-9_.-]*(?:/[A-Za-z0-9_-][A-Za-z0-9_.-]*)*$",
+          "description": "以内容包目录为基准的相对路径，如 data/strings.json。"
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "assets", "data"],
+      "properties": {
+        "id": { "$ref": "#/$defs/identifier" },
+        "assets": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/identifier" }
+        },
+        "data": { "type": "object", "description": "由项目定义的场景 JSON 数据。" }
+      }
+    }
+  }
+}

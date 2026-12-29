@@ -1,0 +1,58 @@
+{
+  "name": "@local/mini-game-kit",
+  "version": "0.2.0",
+  "description": "Modular H5 mini-game foundations with optional 2D, isometric, orthographic and 3D rendering",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./dist/core.js",
+    "./scenes": "./dist/scenes.js",
+    "./content": "./dist/content.js",
+    "./systems": "./dist/systems.js",
+    "./h5": "./dist/h5.js",
+    "./kinema": "./dist/kinema.js",
+    "./overworld": "./dist/overworld.js",
+    "./input": "./dist/input.js",
+    "./audio": "./dist/audio.js",
+    "./pack.schema.json": "./dist/pack.schema.json",
+    "./common": "./dist/common.js",
+    "./render": "./dist/render.js",
+    "./canvas": "./dist/canvas.js",
+    "./iso": "./dist/iso.js",
+    "./pixi": "./dist/pixi.js",
+    "./ortho": "./dist/ortho.js",
+    "./three": "./dist/three.js",
+    "./three-assets": "./dist/three-assets.js",
+    "./ui": "./dist/ui.js",
+    "./assets": "./dist/assets.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "licenses",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "new": "node tools/create.mjs",
+    "test": "node --test tests/*.test.js",
+    "verify": "npm test && npm run build && node tests/packaging.mjs && node tests/browser.mjs",
+    "bundle": "node tools/archive.mjs",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@overworld-engine/core": "3.2.0",
+    "@overworld-engine/quest": "3.2.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.2",
+    "pixi.js": "8.10.2",
+    "playwright": "1.58.2",
+    "prettier": "3.5.3",
+    "react": "18.3.1",
+    "three": "0.184.0",
+    "zustand": "5.0.12"
+  }
+}

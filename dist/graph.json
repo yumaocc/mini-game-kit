@@ -1,0 +1,272 @@
+{
+  "core": {
+    "files": [
+      "core.js",
+      "shared/5R2TUHCE.js",
+      "shared/CELVOVXZ.js",
+      "shared/TUJDLVQX.js",
+      "shared/OD6NLZHK.js"
+    ],
+    "bytes": 12465,
+    "libraries": [
+      "@overworld-engine/core",
+      "zustand"
+    ],
+    "notices": [
+      "Overworld",
+      "zustand"
+    ]
+  },
+  "content": {
+    "files": [
+      "content.js",
+      "shared/47NXLK24.js",
+      "shared/OD6NLZHK.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 4302,
+    "libraries": [],
+    "notices": []
+  },
+  "scenes": {
+    "files": [
+      "scenes.js",
+      "shared/5R2TUHCE.js",
+      "shared/CELVOVXZ.js",
+      "shared/TUJDLVQX.js",
+      "shared/OD6NLZHK.js",
+      "shared/47NXLK24.js"
+    ],
+    "bytes": 15438,
+    "libraries": [
+      "@overworld-engine/core",
+      "zustand"
+    ],
+    "notices": [
+      "Overworld",
+      "zustand"
+    ]
+  },
+  "common": {
+    "files": [
+      "common.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 4393,
+    "libraries": [],
+    "notices": []
+  },
+  "render": {
+    "files": [
+      "render.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 2365,
+    "libraries": [],
+    "notices": []
+  },
+  "canvas": {
+    "files": [
+      "canvas.js",
+      "shared/GEG6JUHF.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 4274,
+    "libraries": [],
+    "notices": []
+  },
+  "iso": {
+    "files": [
+      "iso.js",
+      "shared/GEG6JUHF.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 4484,
+    "libraries": [],
+    "notices": []
+  },
+  "pixi": {
+    "files": [
+      "pixi.js",
+      "shared/VDVOFUEZ.js",
+      "shared/RJZIPDMP.js",
+      "shared/TUJDLVQX.js",
+      "shared/YJA3F2CG.js",
+      "shared/KDSJM6RC.js",
+      "shared/QOLWF575.js",
+      "shared/ALYMVVPZ.js",
+      "shared/PQ5HMZY6.js",
+      "shared/LZIPZKPW.js",
+      "shared/4535JROZ.js",
+      "shared/M7PDYSM6.js"
+    ],
+    "bytes": 493933,
+    "libraries": [
+      "@pixi/colord",
+      "earcut",
+      "eventemitter3",
+      "ismobilejs",
+      "parse-svg-path",
+      "pixi.js"
+    ],
+    "notices": [
+      "earcut",
+      "eventemitter3",
+      "ismobilejs",
+      "parse-svg-path",
+      "pixi-colord",
+      "pixi.js"
+    ]
+  },
+  "three": {
+    "files": [
+      "three.js",
+      "shared/ZU6O5RY4.js",
+      "shared/BTS5SJ3P.js",
+      "shared/KTAKQYQY.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 557032,
+    "libraries": [
+      "three"
+    ],
+    "notices": [
+      "three"
+    ]
+  },
+  "ortho": {
+    "files": [
+      "ortho.js",
+      "shared/ZU6O5RY4.js",
+      "shared/BTS5SJ3P.js",
+      "shared/KTAKQYQY.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 557175,
+    "libraries": [
+      "three"
+    ],
+    "notices": [
+      "three"
+    ]
+  },
+  "three-assets": {
+    "files": [
+      "three-assets.js",
+      "shared/UFP2AIMU.js",
+      "shared/AVEQZLYM.js",
+      "shared/7U3ZNJ3N.js",
+      "shared/BTS5SJ3P.js",
+      "shared/TUJDLVQX.js",
+      "shared/BI7WFFZA.js",
+      "shared/KTAKQYQY.js"
+    ],
+    "bytes": 600173,
+    "libraries": [
+      "three"
+    ],
+    "notices": [
+      "three"
+    ]
+  },
+  "assets": {
+    "files": [
+      "assets.js",
+      "shared/AVEQZLYM.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 1494,
+    "libraries": [],
+    "notices": []
+  },
+  "input": {
+    "files": [
+      "input.js",
+      "shared/BTIJOFRJ.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 4788,
+    "libraries": [],
+    "notices": []
+  },
+  "audio": {
+    "files": [
+      "audio.js",
+      "shared/BN5ITQBU.js",
+      "shared/AVEQZLYM.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 2516,
+    "libraries": [],
+    "notices": []
+  },
+  "ui": {
+    "files": [
+      "ui.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 2094,
+    "libraries": [],
+    "notices": []
+  },
+  "systems": {
+    "files": [
+      "systems.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 5294,
+    "libraries": [],
+    "notices": []
+  },
+  "kinema": {
+    "files": [
+      "kinema.js",
+      "shared/TUJDLVQX.js"
+    ],
+    "bytes": 3840,
+    "libraries": [],
+    "notices": [
+      "Kinema-MIT"
+    ]
+  },
+  "overworld": {
+    "files": [
+      "overworld.js",
+      "shared/CELVOVXZ.js",
+      "shared/TUJDLVQX.js",
+      "shared/OD6NLZHK.js"
+    ],
+    "bytes": 15072,
+    "libraries": [
+      "@overworld-engine/core",
+      "@overworld-engine/quest",
+      "zustand"
+    ],
+    "notices": [
+      "Overworld",
+      "zustand"
+    ]
+  },
+  "h5": {
+    "files": [
+      "h5.js",
+      "shared/ZU6O5RY4.js",
+      "shared/BTS5SJ3P.js",
+      "shared/UFP2AIMU.js",
+      "shared/AVEQZLYM.js",
+      "shared/7U3ZNJ3N.js",
+      "shared/TUJDLVQX.js",
+      "shared/BI7WFFZA.js",
+      "shared/KTAKQYQY.js",
+      "shared/BTIJOFRJ.js",
+      "shared/BN5ITQBU.js"
+    ],
+    "bytes": 608149,
+    "libraries": [
+      "three"
+    ],
+    "notices": [
+      "three"
+    ]
+  }
+}
